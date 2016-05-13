@@ -1,4 +1,4 @@
-This page is about everything concerning general building information for JCoRe, from configuration to best practices and conventions.
+This page is about everything concerning JCoRe releases
 
 # Preparing a release
 
