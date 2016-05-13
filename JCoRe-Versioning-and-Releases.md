@@ -2,7 +2,7 @@ This page elaborates on JCoRe conventions on version numbering and release handl
 
 # Version numbering
 
-JCoRe version numbers follow the basic Maven conventions illustrated, for example, [here](http://www.mojohaus.org/versions-maven-plugin/version-rules.html). Further, in addition to the major version, JCoRe also requires a minor and bugfix version always to be present (possibly be 0). We currently do not use build numbers and the only qualifier in use is SNAPSHOT.
+JCoRe version numbers follow the basic Maven conventions illustrated, for example, [here](http://www.mojohaus.org/versions-maven-plugin/version-rules.html). Further, in addition to the major version, JCoRe also requires a minor and bugfix version number always to be present (possibly be 0, e.g. 2.1.0). We currently do not use build numbers and the only qualifier in use is SNAPSHOT.
 
 ## Version number semantics
 
