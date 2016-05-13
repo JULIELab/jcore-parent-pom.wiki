@@ -22,7 +22,7 @@ It is also possible for individual components to be released due to a bugfix. Th
 * do not cause the whole of JCoRe to adapt the new bugfix version and do not require a release tag
 * deploy only the bugfixed component to Maven Central.
 
-According to the JCoRe versioning contract, the bugfix must not break compatibility within its minor JCoRe release. Thus, new bugfix versions of components should always just be "better" than former versions and should be usable within a minor release no questions asked.
+According to the JCoRe versioning contract, the bugfix must not break compatibility within its minor JCoRe release. Thus, new bugfix versions of components should always just be "better" than former versions and should be usable within a minor release no questions asked. Other components depending on the bugfixed component may either refer exactly to the new version number which would make a bugfix version of the dependent component necessary as well. To circumvent a process where one component is advanced in its bugfix version only due to a bugfix of its dependencies, a version range up until to, but not including, the next minor release number may be specified. For example, if a component is bugfixed from version 2.1.0 to 2.1.1, dependent components might just specify the version range `[${jcore-version},2.2)`.
 
 # Preparing the next release cycle
 
